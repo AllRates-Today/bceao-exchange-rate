@@ -32,37 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Central Bank of West African States (BCEAO) — 27 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-04 by Central Bank of West African States (BCEAO) — 24 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | XOF | reference | 163.76 |
-| AUD | XOF | reference | 399.9 |
-| BRL | XOF | reference | 108.23 |
-| CAD | XOF | reference | 421.84 |
-| CHF | XOF | reference | 713.54 |
-| CNY | XOF | reference | 90.24 |
-| CZK | XOF | reference | 26.93 |
-| DKK | XOF | reference | 87.77 |
+| AUD | XOF | reference | 398.9 |
+| BRL | XOF | reference | 106.48 |
+| CAD | XOF | reference | 425.61 |
+| CHF | XOF | reference | 711.22 |
+| CNY | XOF | reference | 91.04 |
+| CZK | XOF | reference | 26.89 |
+| DKK | XOF | reference | 87.78 |
 | EUR | XOF | reference | 655.957 |
-| GBP | XOF | reference | 785.17 |
-| HKD | XOF | reference | 76.73 |
-| HUF | XOF | reference | 1.78 |
-| ILS | XOF | reference | 185.42 |
-| INR | XOF | reference | 6.5 |
-| JPY | XOF | reference | 3.7619 |
-| KRW | XOF | reference | 0.45 |
-| KWD | XOF | reference | 1945.366 |
-| NOK | XOF | reference | 61.38 |
-| NZD | XOF | reference | 327.37 |
-| PLN | XOF | reference | 147.65 |
-| SAR | XOF | reference | 160.376 |
-| SEK | XOF | reference | 58.59 |
-| SGD | XOF | reference | 465.71 |
-| THB | XOF | reference | 17.77 |
-| TRY | XOF | reference | 11.83 |
-| USD | XOF | reference | 601.41 |
-| ZAR | XOF | reference | 34.682 |
+| GBP | XOF | reference | 786.4 |
+| HKD | XOF | reference | 77.52 |
+| HUF | XOF | reference | 1.77 |
+| ILS | XOF | reference | 184.84 |
+| INR | XOF | reference | 6.53 |
+| JPY | XOF | reference | 3.771 |
+| KRW | XOF | reference | 0.46 |
+| NOK | XOF | reference | 61.03 |
+| NZD | XOF | reference | 326.07 |
+| PLN | XOF | reference | 147.44 |
+| SEK | XOF | reference | 58.38 |
+| SGD | XOF | reference | 468.47 |
+| THB | XOF | reference | 17.83 |
+| TRY | XOF | reference | 11.91 |
+| USD | XOF | reference | 607.31 |
+| ZAR | XOF | reference | 34.727 |
 
 </details>
 
