@@ -32,34 +32,37 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by Central Bank of West African States (BCEAO) — 24 rates. Updated 2026-12-11.</summary>
+<summary>Table as text: published 2026-12-14 by Central Bank of West African States (BCEAO) — 27 rates. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | XOF | reference | 396.09 |
-| BRL | XOF | reference | 105.67 |
-| CAD | XOF | reference | 422.54 |
-| CHF | XOF | reference | 705.56 |
-| CNY | XOF | reference | 90.75 |
-| CZK | XOF | reference | 26.78 |
+| AED | XOF | reference | 166.09 |
+| AUD | XOF | reference | 395.56 |
+| BRL | XOF | reference | 105.8 |
+| CAD | XOF | reference | 423.01 |
+| CHF | XOF | reference | 704.88 |
+| CNY | XOF | reference | 91.15 |
+| CZK | XOF | reference | 26.76 |
 | DKK | XOF | reference | 87.75 |
 | EUR | XOF | reference | 655.957 |
-| GBP | XOF | reference | 785.53 |
-| HKD | XOF | reference | 77.4 |
+| GBP | XOF | reference | 785.22 |
+| HKD | XOF | reference | 77.87 |
 | HUF | XOF | reference | 1.78 |
-| ILS | XOF | reference | 182.54 |
-| INR | XOF | reference | 6.56 |
-| JPY | XOF | reference | 3.7608 |
+| ILS | XOF | reference | 183.61 |
+| INR | XOF | reference | 6.62 |
+| JPY | XOF | reference | 3.7684 |
 | KRW | XOF | reference | 0.46 |
-| NOK | XOF | reference | 61.16 |
-| NZD | XOF | reference | 326.92 |
-| PLN | XOF | reference | 146.83 |
-| SEK | XOF | reference | 58.16 |
-| SGD | XOF | reference | 467.74 |
-| THB | XOF | reference | 17.85 |
-| TRY | XOF | reference | 11.84 |
-| USD | XOF | reference | 606.24 |
-| ZAR | XOF | reference | 34.696 |
+| KWD | XOF | reference | 1969.221 |
+| NOK | XOF | reference | 60.91 |
+| NZD | XOF | reference | 327.27 |
+| PLN | XOF | reference | 146.87 |
+| SAR | XOF | reference | 162.658 |
+| SEK | XOF | reference | 58.09 |
+| SGD | XOF | reference | 469.61 |
+| THB | XOF | reference | 17.91 |
+| TRY | XOF | reference | 11.91 |
+| USD | XOF | reference | 609.97 |
+| ZAR | XOF | reference | 34.71 |
 
 </details>
 
