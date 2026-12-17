@@ -32,34 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Central Bank of West African States (BCEAO) — 24 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-16 by Central Bank of West African States (BCEAO) — 24 rates. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | XOF | reference | 393.71 |
-| BRL | XOF | reference | 105.69 |
-| CAD | XOF | reference | 423.47 |
-| CHF | XOF | reference | 703.74 |
-| CNY | XOF | reference | 91.24 |
-| CZK | XOF | reference | 26.78 |
+| AUD | XOF | reference | 392.25 |
+| BRL | XOF | reference | 106.51 |
+| CAD | XOF | reference | 424.27 |
+| CHF | XOF | reference | 703.36 |
+| CNY | XOF | reference | 91.3 |
+| CZK | XOF | reference | 26.75 |
 | DKK | XOF | reference | 87.74 |
 | EUR | XOF | reference | 655.957 |
-| GBP | XOF | reference | 783.84 |
-| HKD | XOF | reference | 78.02 |
-| HUF | XOF | reference | 1.78 |
-| ILS | XOF | reference | 182.08 |
-| INR | XOF | reference | 6.64 |
-| JPY | XOF | reference | 3.7716 |
-| KRW | XOF | reference | 0.46 |
-| NOK | XOF | reference | 60.48 |
-| NZD | XOF | reference | 327.1 |
-| PLN | XOF | reference | 146.89 |
-| SEK | XOF | reference | 57.81 |
-| SGD | XOF | reference | 469.78 |
-| THB | XOF | reference | 17.99 |
-| TRY | XOF | reference | 11.92 |
-| USD | XOF | reference | 611.16 |
-| ZAR | XOF | reference | 34.757 |
+| GBP | XOF | reference | 781.97 |
+| HKD | XOF | reference | 78.22 |
+| HUF | XOF | reference | 1.79 |
+| ILS | XOF | reference | 181.37 |
+| INR | XOF | reference | 6.65 |
+| JPY | XOF | reference | 3.7825 |
+| KRW | XOF | reference | 0.45 |
+| NOK | XOF | reference | 60.53 |
+| NZD | XOF | reference | 327.03 |
+| PLN | XOF | reference | 146.8 |
+| SEK | XOF | reference | 57.7 |
+| SGD | XOF | reference | 470.42 |
+| THB | XOF | reference | 18.03 |
+| TRY | XOF | reference | 11.95 |
+| USD | XOF | reference | 612.81 |
+| ZAR | XOF | reference | 34.674 |
 
 </details>
 
