@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Central Bank of West African States (BCEAO) — 27 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-24 by Central Bank of West African States (BCEAO) (the API currently flags this table as stale) — 27 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
